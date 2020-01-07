@@ -1,4 +1,3 @@
-# Step by step guide for Carthage 
 1. Create a Cartfile in the same directory where your .xcodeproj or .xcworkspace is, Run the following command to create the Cartfile:
 
          touch Cartfile
