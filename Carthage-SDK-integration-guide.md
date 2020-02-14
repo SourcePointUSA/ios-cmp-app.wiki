@@ -6,7 +6,7 @@
          open -a Xcode Cartfile
 3. Add the following framework into Cartfile:
 
-        github "https://github.com/SourcePointUSA/ios-cmp-app.git" "carthage_support"
+        github "https://github.com/SourcePointUSA/ios-cmp-app.git" "develop"
   
 4. Close your Cartfile in Xcode and head back to Terminal. Run the following command:
 
