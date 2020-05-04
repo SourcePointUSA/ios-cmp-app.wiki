@@ -1,4 +1,4 @@
-Luckily our API hasn't change much since then. A few renaming here and there, a couple of different parameters but, the fundamental workflow is essentially the same.
+Luckily our API hasn't changed much since then. A few renaming here and there, a couple of different parameters but, the fundamental workflow is essentially the same.
 
 1. Renamed `ConsentDelegate` to `GDPRConsentDelegate`
 2. Renamed `ConsentViewController` to `GDPRConsentViewController`
