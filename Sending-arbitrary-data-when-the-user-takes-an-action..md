@@ -27,4 +27,4 @@ The SDK will send an object encoding your data in the shape of:
 ## Understanding `SPGDPRArbitraryJson`
 The [`SPGDPRArbitraryJson`](https://github.com/SourcePointUSA/ios-cmp-app/blob/develop/ConsentViewController/Classes/SPGDPRArbitraryJson.swift) encapsulates the values supported by a valid JSON. Being them, primitive types, array of primitive types, `null (nil)` or a dictionary of `[String: SPGDPRArbitraryJson]`.
 
-The `publisherData` attribute of `GDPRAction` is of type `[String: SPGDPRArbitraryJson?]?` to enforce the data being encoded as an JSON object rather than just a primitive type.
+The `publisherData` attribute of `GDPRAction` is of type `[String: SPGDPRArbitraryJson?]` to enforce the data being encoded as an JSON object rather than just a primitive type.
