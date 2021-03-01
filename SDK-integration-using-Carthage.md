@@ -6,11 +6,18 @@
          open -a Xcode Cartfile
 3. Add the following framework into Cartfile:
 
-        github "https://github.com/SourcePointUSA/ios-cmp-app.git" "develop"
+        github "https://github.com/SourcePointUSA/ios-cmp-app.git" == 5.3.5
   
-4. Close your Cartfile in Xcode and head back to Terminal. Run the following command:
+4. Close your Cartfile in Xcode and head back to Terminal. Run the following command for below Xcode 12:
 
     	 carthage update --platform iOS
+
+   As Carthage doesn't work out of the box with Xcode 12, [this document will guide through a workaround that works for most cases.](https://github.com/Carthage/Carthage/blob/master/Documentation/Xcode12Workaround.md)
+  
+   Run the following command for Xcode 12+
+
+        carthage.sh update --platform iOS
+
 5. ### Adding Frameworks to Your Project:
    Back in Xcode, go to Project Navigator. Select the target, choose the General tab at the top, and scroll down to Linked 
    Frameworks and Libraries section at the bottom.
