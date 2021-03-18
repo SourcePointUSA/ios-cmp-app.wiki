@@ -23,7 +23,7 @@
    Frameworks and Libraries section at the bottom.
    In the Carthage Finder window, navigate into Carthage/Build/iOS. Drag **ConsentViewController.framework** into the Linked Frameworks and Libraries section in Xcode.
 
-6. On your application targets’ Build Phases settings tab, click the + icon and choose New Run Script Phase. Create a Run Script in which you specify your shell (ex: /bin/sh), add the following contents to the script area below the shell:
+6. On your application target Build Phases settings tab, click the + icon and choose New Run Script Phase. Create a Run Script in which you specify your shell (ex: /bin/sh), add the following contents to the script area below the shell:
    
       ```/usr/local/bin/carthage copy-frameworks```
   
@@ -34,3 +34,12 @@
 8. Add the paths to the copied frameworks to the “Output Files”: 
 	 
        $(BUILT_PRODUCTS_DIR)/$(FRAMEWORKS_FOLDER_PATH)/ConsentViewController.framework 
+
+## Troubleshooting
+1. With Xcode 12+, if you face below error while running application on simulator then,
+
+   `Building for iOS Simulator, but the linked and embedded framework 'ConsentViewController.framework' was built for iOS + iOS Simulator`
+
+    navigate to Build Settings of your project -> Build Options -> Validate Workspace -> Set to `Yes`.
+
+    ![Validate Workspace](https://github.com/SourcePointUSA/ios-cmp-app/blob/develop/wiki/assets/Validate_Workspace.png)
