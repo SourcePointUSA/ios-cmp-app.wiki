@@ -14,6 +14,8 @@ Depending on whether your organization is a signatory of the Multi-State Privacy
 
 For organizations who have not signed the MSPA and only want to listen for the MSPS. When setting the attributes thusly, the MSPA, as a contractual framework, does not cover your transactions.
 
+>Note: This is the default settings for these attributes. Non-signatories of the MSPA can also just include a `ccpa` campaign in their `config` and these attributes will default to this configuration. 
+
 ```swift
 let campaigns = SPCampaigns(
     ccpa: SPCampaign(gppConfig: SPGPPConfig(
